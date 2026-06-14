@@ -1,0 +1,15 @@
+# data (too large / licensed - download from Kaggle)
+Data/
+data/
+*.csv
+
+# python
+venv/
+__pycache__/
+*.pyc
+
+# notebook checkpoints
+.ipynb_checkpoints/
+
+# saved model artifacts (optional - remove if you want to commit the model)
+*.pkl

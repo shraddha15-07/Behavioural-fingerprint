@@ -1,0 +1,12 @@
+pandas
+numpy
+networkx
+scikit-learn
+xgboost
+matplotlib
+torch
+torch-geometric
+joblib
+fastapi
+uvicorn
+streamlit
